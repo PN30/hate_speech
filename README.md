@@ -14,4 +14,6 @@ The system supports inference on custom user input, producing per-label probabil
 
 This project demonstrates the effectiveness of Transformer-based models for fine-grained hate speech detection and highlights the advantages of aspect-based analysis over simple binary toxicity classification.
 
-Academic project on Aspect-Based Hate Speech Detection using Deep Learning and Transformers.
+University Semester Project on Aspect-Based Hate Speech Detection using Deep Learning and Transformers.
+
+
